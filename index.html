@@ -4,12 +4,12 @@
 <h1>GitHub App「kishibashi4-muse」を作る</h1>
 <div id="codebox" style="display:none">
 <p>作成が終わりました。下のコードを Muse に渡してください。</p>
-<p id="code" style="font-size:2em;font-weight:bold"></p>
+<p id="code" style="font-size:2em;font-weight:bold;word-break:break-all"></p>
 </div>
 <div id="formbox">
 <p>権限: Contents / Issues / Pull requests の読み書きのみ。Webhook なし。インストールできるのは kishibashi4 のリポジトリだけ。</p>
 <form action="https://github.com/settings/apps/new?state=9d1c914b5be138ad" method="post">
-<input type="hidden" name="manifest" value="{&quot;name&quot;: &quot;kishibashi4-muse&quot;, &quot;url&quot;: &quot;https://github.com/kishibashi4&quot;, &quot;hook_attributes&quot;: {&quot;active&quot;: false}, &quot;redirect_url&quot;: &quot;https://kishibashi4.github.io/muse-app-setup/&quot;, &quot;public&quot;: false, &quot;default_permissions&quot;: {&quot;contents&quot;: &quot;write&quot;, &quot;issues&quot;: &quot;write&quot;, &quot;pull_requests&quot;: &quot;write&quot;}}">
+<textarea name="manifest" style="display:none">{"name": "kishibashi4-muse", "url": "https://github.com/kishibashi4", "description": "Muse (personal agent) working on kishibashi4 repositories", "hook_attributes": {"active": false}, "redirect_url": "https://kishibashi4.github.io/muse-app-setup/", "callback_urls": ["https://github.com/kishibashi4"], "public": false, "default_permissions": {"contents": "write", "issues": "write", "pull_requests": "write"}}</textarea>
 <button type="submit" style="font-size:1.2em;padding:.6em 1.2em">GitHubでAppを作成する</button>
 </form>
 </div>
